@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# VS Code
+.vscode/
+
+# Claude Code
+.claude/
+
+# Build artifacts
+build/
+dist/
+
+# Logs
+*.log
+
+# Generated textures
+*_texture.png
+display_texture.png
+departuredisplaytexture.png
